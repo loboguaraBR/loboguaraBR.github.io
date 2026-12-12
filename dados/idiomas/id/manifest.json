@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "source": "Traduções do Rotina Aí (id)",
-  "data_date": "2026-12-09",
-  "built_at": "2026-12-09",
+  "data_date": "2026-12-12",
+  "built_at": "2026-12-12",
   "file": "id.json",
-  "sha256": "80589e064f1bae118ac48187856145dab6c571feacf9e3d12f690d53e0503e96",
-  "bytes": 340142,
-  "count": 2665
+  "sha256": "4165592f4dd8b03cf4320a572f61f2d0ac27ed6dd5c0f815e047ae9ecd698cf6",
+  "bytes": 331578,
+  "count": 2627
 }
